@@ -1,0 +1,30 @@
+{
+  "name": "miracle-ogbemudia-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource/anton": "^6.0.0",
+    "@fontsource/inter": "^6.0.0",
+    "@fontsource/jetbrains-mono": "^6.0.0",
+    "@fontsource/manrope": "^6.0.0",
+    "@fontsource/space-grotesk": "^6.0.0",
+    "motion": "^15.0.3",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-router-dom": "^7.6.2"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.6",
+    "@types/react-dom": "^19.1.6",
+    "@vitejs/plugin-react": "^4.5.0",
+    "typescript": "~5.8.3",
+    "vite": "^6.3.5"
+  }
+}
